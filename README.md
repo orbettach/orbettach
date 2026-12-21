@@ -10,6 +10,7 @@ Industrial Engineering & Management student at Ruppin Academic Center (2nd year)
 
 | Project | What it is |
 |---|---|
+| [EL AL × Starlink BI](https://github.com/orbettach/elal-starlink-bi) | End-to-end BI course project: data-quality checks, Python ETL, star schema and Tableau dashboards for ancillary revenue and loyalty (team of 3, in progress) |
 | [FLUX](https://github.com/orbettach/Flux) · [live demo](https://sensational-cheesecake-8018b1.netlify.app/) | AI-powered personal budget web app: Gemini insights and Smart Import of bank statements |
 | [VIZO](https://github.com/orbettach/Vizo) | Adaptive VR eye-exam concept: Figma 3D simulations and usability testing |
 
